@@ -14,6 +14,10 @@ Sensepad, een tactiele vervanging van de computermuis voor blinde mensen met als
 Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
 (in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
 
+
+SAMENVATTING START HIER:
+Digitale interfaces zijn altijd in eerste instantie gemaakt voor visuele herkenning.
+
 - Wat is het probleem? (cfr. 'wie heeft welk probleem?').
 - Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
 - Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
