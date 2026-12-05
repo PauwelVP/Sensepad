@@ -10,4 +10,5 @@ Integreer een kritische reflectie in deze toelichting.
 
 VANAF HIER BEGINT TEKST:
 
-Storyboard - Figma AI gebruikt, op basis van per situatie gegeven uitleg, voor totaal 9 situaties.
+Storyboard - Figma AI gebruikt op basis van per situatie gegeven uitleg, voor totaal 9 situaties om een storyboard te maken..
+Protocols - Claude Anthropic AI gebruikt om leesbaarheid en samenhang van testprotocol wave 1 & 2 te verbeteren, zonder inhoudelijke veranderingen.
