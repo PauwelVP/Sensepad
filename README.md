@@ -36,7 +36,7 @@ Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker 
 - Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
 # Pauwel, ier kan je die render van in je pitch ppt ofz toevoegen
 <p align="center">
-  <img src="img/hero_example.png" width="100%">
+  <img src="img/render_Prototype_1.png" width="100%">
 </p>
 
 Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
