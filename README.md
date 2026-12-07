@@ -33,8 +33,7 @@ Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker 
 # Op basis van Interviews in beide Discovery (N=1) en Defenition (N=3) fase van het project. Door middel van gebruikerstesten werden specifieke aspecten van het concept verfijnt en onderzocht. Pauwel kan je ier aan toevoegen?
 - Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
 # Sensepad geeft blinde mensen dezelfde kansen als mensen met zicht, door hun dezelfde functies en efficientie van computermuis-gebruik toe te kennen. Door middel van een tactiele voelknop, die bovendien werkt als fysieke cursor over een scherm, kan de gebruiker zich orienteren in de digitale interface. Dankzij geijkte vertalingen van de standaard muisknoppen. 
-- Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
-# Pauwel, ier kan je die render van in je pitch ppt ofz toevoegen
+
 <p align="center">
   <img src="img/render_Prototype_1.png" width="100%">
 </p>
