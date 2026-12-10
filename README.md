@@ -1,14 +1,10 @@
 # Sensepad
-Voeg deze zelfde omschrijving ook toe aan Github (rechtsboven bij 'about' op het tandwiel klikken).*
-
 Sensepad, een tactiele vervanging van de computermuis voor blinde mensen met als doel meer context, overzicht en efficientie in de navigatie van digitale interfaces te geven.
-
 
 > 🛠️ Built by `Pauwel Van Praet` & `Sibe Korsgaard`  
 >🔥 Supervised by prof. dr. Bas Baccarne, Yannick Christiaens & Wouter Devriese    
 >🌱 Grown at Ghent University, Belgium 🏛️ Industrial Design Engineering   
 >👥 [Overview of all projects](https://github.com/basbaccarne/human-centered-design)
-
 
 ## Samenvatting
 Blinde mensen ervaren moeilijkheden bij het navigeren door digitale interfaces, zoals websites en applicaties. Momenteel zijn ze hiervoor voornamelijk afhankelijk van schermlezers en de tab-toets. Deze hulpmiddelen laten gebruikers van het ene interactieve element naar het andere springen, waardoor navigeren vaak trager en minder efficiënt verloopt dan met een traditionele computermuis. Bovendien ontbreekt een ruimtelijk overzicht van de interface, waardoor gebruikers moeilijk kunnen inschatten waar bepaalde elementen zich bevinden. Niet alle applicaties ondersteunen bovendien schermlezers of navigatie via de tab-toets.
@@ -26,8 +22,6 @@ Doordat de gebruiker de positie van de voelknop fysiek kan volgen, ontstaat er e
 Daarnaast worden traditionele muisfuncties, zoals de muisknoppen en het scrollwiel, vertaald naar fysieke interacties binnen het Sensepad-concept. Hierdoor kan de gebruiker niet alleen de interface verkennen, maar ook op een meer zelfstandige en efficiënte manier navigeren.
 
 Sensepad wil zo blinde gebruikers meer overzicht, controle en zelfstandigheid bieden bij het gebruik van digitale interfaces. 
-
-
 
 ## Inhoudstafel
 
