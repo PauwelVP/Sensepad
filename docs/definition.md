@@ -4,7 +4,7 @@
 Max. 1000 woorden.    
 Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 ## Doestellingen
-Wat wilde je bereiken in deze fase?    
+Wat wilde je bereiken in deze fase?
 Welke deelvragen moesten hiervoor beantwoord worden?
 ## Materiaal & methoden
 Hoe onderzocht je dit? Wees volledig.  

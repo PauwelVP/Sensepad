@@ -25,18 +25,9 @@ Doordat de gebruiker de positie van de voelknop fysiek kan volgen, ontstaat er e
 
 Daarnaast worden traditionele muisfuncties, zoals de muisknoppen en het scrollwiel, vertaald naar fysieke interacties binnen het Sensepad-concept. Hierdoor kan de gebruiker niet alleen de interface verkennen, maar ook op een meer zelfstandige en efficiënte manier navigeren.
 
-Sensepad wil zo blinde gebruikers meer overzicht, controle en zelfstandigheid bieden bij het gebruik van digitale interfaces.
+Sensepad wil zo blinde gebruikers meer overzicht, controle en zelfstandigheid bieden bij het gebruik van digitale interfaces. 
 
-VANAF HIER UITLEG OVER WAT ER IN DE SAMENVATTING MOET STAAN + MIJN TIJDELIJEK ANTWOORDEN OP DE VRAGEN DIE IN DE BOVENSTAANDE SAMENVATTING VERWERKT ZITTEN
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)  
 
-- Wat is het probleem? (cfr. 'wie heeft welk probleem?').
-### Blinde mensen missen overzicht in het navigeren van digitale interfaces zoals websites, app's of andere UI elementen. 
-- Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
-### Op basis van Interviews in beide Discovery (N=1) en Defenition (N=3) fase van het project. Door middel van gebruikerstesten werden specifieke aspecten van het concept verfijnt en onderzocht. Pauwel kan je ier aan toevoegen?
-- Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
-### Sensepad geeft blinde mensen dezelfde kansen als mensen met zicht, door hun dezelfde functies en efficientie van computermuis-gebruik toe te kennen. Door middel van een tactiele voelknop, die bovendien werkt als fysieke cursor over een scherm, kan de gebruiker zich orienteren in de digitale interface. Dankzij geijkte vertalingen van de standaard muisknoppen.     
 
 ## Inhoudstafel
 
@@ -53,3 +44,5 @@ Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker 
 11. [Licentie](/docs/licentie.md)
 
  [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
+
+^^^voorbeeld van APA normering
