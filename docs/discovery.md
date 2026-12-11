@@ -1,8 +1,8 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Discovery
-Max. 1000 woorden.   
-Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
+<!--Max. 1000 woorden.   
+Maak voldoende gebruik van schematische/grafische weergaves en tabellen.-->
 ## Doestellingen
 <!--Wat wilde je bereiken?   
 Welke deelvragen moesten hiervoor beantwoord worden? -->   
@@ -14,11 +14,11 @@ focussen op mensen met een visuele beperking die moeite hebben met het gebruik v
 privilege waar we van uitgaan dat iedereen heeft maar niets is minder waar.
 Wat zijn de moeilijkheden van slechtzienden bij het gebruik van een computer, thuis of in de werkplek?
 ### Deelvragen
-• Hoe navigeren slechtzienden met muis en toetsenbord?    
-• Vanaf welke intensiteit van zichtverlies wordt het lastig om te navigeren op het internet?    
-• Hoe maak je een Survey voor visueel beperkte mensen?    
-• Hoeveel slechtzienden kunnen braille lezen?    
-• Hoe kan de interactie tussen de computer en een slechtziende persoon sneller gemaakt worden?    
+    • Hoe navigeren slechtzienden met muis en toetsenbord?    
+    • Vanaf welke intensiteit van zichtverlies wordt het lastig om te navigeren op het internet?    
+    • Hoe maak je een Survey voor visueel beperkte mensen?    
+    • Hoeveel slechtzienden kunnen braille lezen?    
+    • Hoe kan de interactie tussen de computer en een slechtziende persoon sneller gemaakt worden?    
 • Hoe typen slechtziende of blinde mensen?    
 ## methoden
 Ik ben dit onderzoek begonnen met literatuuronderzoek van papers via consensus en google scholar. Ook heb ik
