@@ -4,8 +4,8 @@
 Max. 1000 woorden.   
 Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 ## Doestellingen
-Wat wilde je bereiken?   
-Welke deelvragen moesten hiervoor beantwoord worden?    
+<!--Wat wilde je bereiken?   
+Welke deelvragen moesten hiervoor beantwoord worden? -->   
 Bij deze onderzoeksfase zou ik graag willen focussen op een probleem vinden dat relevant is. Elk probleem heeft
 natuurlijk een bepaalde impact op personen maar sommige zijn veel zwaarder dan andere. Hiermee bedoel ik
 dus dat ik geen kleine frustraties die af en toe opkomen wil oplossen terwijl er meer dan genoeg mensen zijn
@@ -20,7 +20,7 @@ Wat zijn de moeilijkheden van slechtzienden bij het gebruik van een computer, th
 • Hoeveel slechtzienden kunnen braille lezen?
 • Hoe kan de interactie tussen de computer en een slechtziende persoon sneller gemaakt worden?
 • Hoe typen slechtziende of blinde mensen?
-## Materiaal & methoden
+## methoden
 Ik ben dit onderzoek begonnen met literatuuronderzoek van papers via consensus en google scholar. Ook heb ik
 op Reddit een platform waar iedereen vragen kan stellen en antwoorden vragen gesteld. Uit die vragen kwam
 jammer genoeg niet veel duidelijkheid. Na een productief gesprek met Specialist in inclusief en participatief
@@ -34,8 +34,8 @@ doorgrondiger te onderzoeken en mijn concept te bekomen.
 Hoe onderzocht je dit? Wees volledig.    
 Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (link door naar het protocol).
 ## Resultaten
-Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).
+<!--Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).-->
 ## Conclusies & implicaties
-Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
+<!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)   

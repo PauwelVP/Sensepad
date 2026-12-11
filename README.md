@@ -37,6 +37,6 @@ Sensepad wil zo blinde gebruikers meer overzicht, controle en zelfstandigheid bi
 10. [Bijlagen](./docs/bijlagen.md)
 11. [Licentie](/docs/licentie.md)
 
- [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
+<!--> [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
 
-^^^voorbeeld van APA normering
+^^^voorbeeld van APA normering-->

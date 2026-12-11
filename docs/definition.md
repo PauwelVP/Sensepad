@@ -1,6 +1,6 @@
 [← Terug naar hoofdpagina](../README.md)
 
-# Definition
+<!--# Definition
 Max. 1000 woorden.    
 Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 ## Doestellingen
@@ -15,6 +15,6 @@ Link naar je volledige protocol voor meer informatie.
 Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...).   
 Link naar je volledige rapport voor meer informatie.
 ## Conclusies & implicaties
-Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
+Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   
