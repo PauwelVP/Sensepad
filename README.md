@@ -13,7 +13,7 @@ Om dit probleem aan te pakken, werd Sensepad ontwikkeld. Het project werd onderz
 <p align="center">
   <img src="img/render_Prototype_1.png" width="100%">
 </p>
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
+<!--Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .-->    
 
 Sensepad is een hulpmiddel waarmee blinde gebruikers digitale interfaces op een meer intuïtieve manier kunnen verkennen, die dichter aansluit bij de manier waarop ziende mensen interfaces navigeren. Het bestaat uit een fysieke, tactiele voelknop die over een fysiek werkoppervlak bewogen wordt en functioneert als een fysieke cursor. Door middel van hoogteveranderingen krijgt de gebruiker tactiele feedback over de positie van de cursor en kan die onderscheiden of hij zich op een interactief element bevindt. Tegelijkertijd vertelt de schermlezer welk element zich onder de cursor bevindt.
 

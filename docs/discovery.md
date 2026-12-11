@@ -14,12 +14,12 @@ focussen op mensen met een visuele beperking die moeite hebben met het gebruik v
 privilege waar we van uitgaan dat iedereen heeft maar niets is minder waar.
 Wat zijn de moeilijkheden van slechtzienden bij het gebruik van een computer, thuis of in de werkplek?
 ### Deelvragen
-• Hoe navigeren slechtzienden met muis en toetsenbord?
-• Vanaf welke intensiteit van zichtverlies wordt het lastig om te navigeren op het internet?
-• Hoe maak je een Survey voor visueel beperkte mensen?
-• Hoeveel slechtzienden kunnen braille lezen?
-• Hoe kan de interactie tussen de computer en een slechtziende persoon sneller gemaakt worden?
-• Hoe typen slechtziende of blinde mensen?
+• Hoe navigeren slechtzienden met muis en toetsenbord?    
+• Vanaf welke intensiteit van zichtverlies wordt het lastig om te navigeren op het internet?    
+• Hoe maak je een Survey voor visueel beperkte mensen?    
+• Hoeveel slechtzienden kunnen braille lezen?    
+• Hoe kan de interactie tussen de computer en een slechtziende persoon sneller gemaakt worden?    
+• Hoe typen slechtziende of blinde mensen?    
 ## methoden
 Ik ben dit onderzoek begonnen met literatuuronderzoek van papers via consensus en google scholar. Ook heb ik
 op Reddit een platform waar iedereen vragen kan stellen en antwoorden vragen gesteld. Uit die vragen kwam
