@@ -42,13 +42,39 @@ Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (li
 #### Gestelde vragen(consensus)
 • Problemen van slechtzienden bij het gebruiken van een bureau.
 • Problemen van visueel beperkte mensen bij computergebruik.
-#### Resultaten uit papers
+#### Interessante informatie uit papers
 Paper 1    
 Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level,
 Satisfaction, and Challenges
 <p align="center">
   <img src="Effectiveness_of_assistive_technology.png" width="100%">
 </p>
+(McDonnall, Steverson, Sergi, 2023, p.12)    
+“Accessing certain software, websites, or digital documents was the most common challenge experienced,
+mentioned by 59.1% participants, representing an ongoing problem in the technological workplace environment
+for people with B/LV.”
+(McDonnall, M., Steverson, A., & Sergi, K. (2023). Assistive technology use in the workplace by people with
+blindness and low vision: Perceived skill level, satisfaction, and challenges. Assistive Technology, 36, 429 - 436.)
+
+Paper 2    
+The accessibility of digital technologies for people with visual impairment and blindness: a scoping review 
+
+“For example, many applications or websites are developed for sighted users, where information is
+communicated through visual content without providing alternatives for assistive technology users.”    
+(Kerdar, S. H., & Kirchhoff, B. M. (2024). The accessibility of digital technologies for people with visual impairment
+and blindness: a scoping review. Discover Computing, 27.)
+
+Paper 3    
+Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For Visually Impaired Users
+
+"Smartphones, laptops, and tablets are quietly load bearing infrastructure for modern life – the way people study,
+work, communicate and navigate the world. Looking more closely however at how these devices work reveals a
+problem that mainstream technology conversations often ignore; that nearly all of these are designed, from the
+ground up, on the assumption that anyone using them can see."
+
+(Nagar, M., N, S., & Jaiswal, A. (2026). Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For
+Visually Impaired Users. Frontiers of Multidisciplinary Research. Https://doi.org/10.65601/fomr.2026.1.3.4)
+
 ## Conclusies & implicaties
 <!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
