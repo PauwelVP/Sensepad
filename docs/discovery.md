@@ -34,7 +34,21 @@ doorgrondiger te onderzoeken en mijn concept te bekomen.
 Hoe onderzocht je dit? Wees volledig.    
 Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (link door naar het protocol).
 ## Resultaten
+
 <!--Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).-->
+#### [Rapport](<Rapport_Discovery.pdf>)    
+
+### Literatuuronderzoek
+#### Gestelde vragen(consensus)
+• Problemen van slechtzienden bij het gebruiken van een bureau.
+• Problemen van visueel beperkte mensen bij computergebruik.
+#### Resultaten uit papers
+Paper 1    
+Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level,
+Satisfaction, and Challenges
+<p align="center">
+  <img src="img\Schermafbeelding 2026-12-13 153118.png" width="100%">
+</p>
 ## Conclusies & implicaties
 <!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
