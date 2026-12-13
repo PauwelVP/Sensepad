@@ -47,7 +47,7 @@ Paper 1
 Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level,
 Satisfaction, and Challenges
 <p align="center">
-  <img src="img\Effectiveness_of_assistive_technology.png" width="100%">
+  <img src="Effectiveness_of_assistive_technology.png" width="100%">
 </p>
 ## Conclusies & implicaties
 <!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
