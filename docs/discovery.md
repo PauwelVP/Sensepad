@@ -36,14 +36,14 @@ Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (li
 ## Resultaten
 
 <!--Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).-->
-#### [Rapport](<Rapport_Discovery.pdf>)    
+[Rapport](<Rapport_Discovery.pdf>)    
 
 ### Literatuuronderzoek
 #### Gestelde vragen(consensus)
 • Problemen van slechtzienden bij het gebruiken van een bureau.
 • Problemen van visueel beperkte mensen bij computergebruik.
 #### Interessante informatie uit papers
-Paper 1    
+##### Paper 1    
 Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level,
 Satisfaction, and Challenges
 <p align="center">
@@ -56,7 +56,7 @@ for people with B/LV.”
 (McDonnall, M., Steverson, A., & Sergi, K. (2023). Assistive technology use in the workplace by people with
 blindness and low vision: Perceived skill level, satisfaction, and challenges. Assistive Technology, 36, 429 - 436.)
 
-Paper 2    
+##### Paper 2    
 The accessibility of digital technologies for people with visual impairment and blindness: a scoping review 
 
 “For example, many applications or websites are developed for sighted users, where information is
@@ -64,7 +64,7 @@ communicated through visual content without providing alternatives for assistive
 (Kerdar, S. H., & Kirchhoff, B. M. (2024). The accessibility of digital technologies for people with visual impairment
 and blindness: a scoping review. Discover Computing, 27.)
 
-Paper 3    
+##### Paper 3    
 Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For Visually Impaired Users
 
 "Smartphones, laptops, and tablets are quietly load bearing infrastructure for modern life – the way people study,
@@ -74,6 +74,13 @@ ground up, on the assumption that anyone using them can see."
 
 (Nagar, M., N, S., & Jaiswal, A. (2026). Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For
 Visually Impaired Users. Frontiers of Multidisciplinary Research. Https://doi.org/10.65601/fomr.2026.1.3.4)
+### Info uit Surveys
+
+<p align="center">
+  <img src="tabel_survey_resultaten.png" width="100%">
+</p>
+
+### Interview
 
 ## Conclusies & implicaties
 <!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
