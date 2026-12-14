@@ -31,11 +31,11 @@ Na een overleg met Wanda Gaertner, specialist in inclusief en participatief ontw
 
 Vervolgens werden kwalitatieve interviews ingezet om de ervaringen en onderliggende problemen van de doelgroep diepgaander te onderzoeken. Tot slot werd aanvullend literatuuronderzoek uitgevoerd om de geïdentificeerde problemen verder te onderbouwen en mogelijke oplossingsrichtingen te verkennen.
 
-De volledige onderzoeksaanpak en uitvoering zijn terug te vinden in het [onderzoeksprotocol](protocol.pdf).
+De volledige onderzoeksaanpak en uitvoering zijn terug te vinden in het [onderzoeksprotocol](/reports%20and%20protocols/protocol.pdf).
 
 ## Resultaten
 
-De combinatie van literatuuronderzoek, survey en interviews leverde verschillende inzichten op rond de toegankelijkheid van digitale toepassingen. De volledige onderzoeksresultaten zijn opgenomen in het [onderzoeksrapport](Rapport_Discovery.pdf).
+De combinatie van literatuuronderzoek, survey en interviews leverde verschillende inzichten op rond de toegankelijkheid van digitale toepassingen. De volledige onderzoeksresultaten zijn opgenomen in het [onderzoeksrapport](/reports%20and%20protocols/Rapport_Discovery.pdf).
 
 ### Literatuuronderzoek
 
