@@ -77,7 +77,7 @@ Visually Impaired Users. Frontiers of Multidisciplinary Research. Https://doi.or
 ### Info uit Surveys
 
 <p align="center">
-  <img src="tabel_survey_resultaten.png" width="100%">
+  <img src="tabel_survey_resultaten.png" width="80%">
 </p>
 
 ### Interview
