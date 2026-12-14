@@ -1,125 +1,102 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Discovery
-<!--Max. 1000 woorden.   
-Maak voldoende gebruik van schematische/grafische weergaves en tabellen.-->
-## Doestellingen
-<!--Wat wilde je bereiken?   
-Welke deelvragen moesten hiervoor beantwoord worden? -->   
-Bij deze onderzoeksfase zou ik graag willen focussen op een probleem vinden dat relevant is. Elk probleem heeft
-natuurlijk een bepaalde impact op personen maar sommige zijn veel zwaarder dan andere. Hiermee bedoel ik
-dus dat ik geen kleine frustraties die af en toe opkomen wil oplossen terwijl er meer dan genoeg mensen zijn
-die elke dag geconfronteerd worden met hun problemen. Met deze mentaliteit heb ik er dus voor gekozen om te
-focussen op mensen met een visuele beperking die moeite hebben met het gebruik van een computer, een
-privilege waar we van uitgaan dat iedereen heeft maar niets is minder waar.
-Wat zijn de moeilijkheden van slechtzienden bij het gebruik van een computer, thuis of in de werkplek?
+
+## Doelstellingen
+
+Het doel van deze onderzoeksfase is het identificeren van een relevante ontwerpuitdaging binnen het domein van toegankelijk computergebruik. Hierbij wordt specifiek gefocust op mensen met een visuele beperking die moeilijkheden ervaren bij het gebruik van computers, zowel thuis als op de werkplek.
+
+De keuze voor deze doelgroep vloeit voort uit de maatschappelijke relevantie van het probleem. Hoewel computergebruik voor veel mensen vanzelfsprekend is geworden, zijn digitale toepassingen niet voor iedereen even toegankelijk. Voor mensen met een visuele beperking kunnen dagelijkse computertaken aanzienlijke drempels vormen.
+
+Het onderzoek richt zich daarom op de volgende hoofdvraag:
+
+**Welke moeilijkheden ervaren mensen met een visuele beperking bij het gebruik van computers in hun dagelijkse omgeving?**
+
 ### Deelvragen
-• Hoe navigeren slechtzienden met muis en toetsenbord?    
-• Vanaf welke intensiteit van zichtverlies wordt het lastig om tenavigeren op het internet?    
-• Hoe maak je een Survey voor visueel beperkte mensen?    
-• Hoeveel slechtzienden kunnen braille lezen?    
-• Hoe kan de interactie tussen de computer en een slechtziende persoonsneller gemaakt worden?    
-• Hoe typen slechtziende of blinde mensen?    
-## methoden
-Ik ben dit onderzoek begonnen met literatuuronderzoek van papers via consensus en google scholar. Ook heb ik
-op Reddit een platform waar iedereen vragen kan stellen en antwoorden vragen gesteld. Uit die vragen kwam
-jammer genoeg niet veel duidelijkheid. Na een productief gesprek met Specialist in inclusief en participatief
-ontwerpen, Wanda Gaertner heb ik gekozen om mijn onderzoek te initialiseren aan de hand van een survey die
-met haar hulp aangeboden kan worden aan visueel beperkte mensen. Uit deze survey zal ik mijn probleemruimte
-verkennen en mensen rekruteren voor interviews. Via deze interviews wil ik dan de onderliggende problemen
-bekomen. Bij het maken van de survey is het natuurlijk belangrijk om de toegankelijkheid hiervan voorop te
-stellen. Om dit te bereiken maak ik de survey op basis van de WCAG (Web Content Accessibility Guidelines). Eens
-ik een meer afgebakende probleemstelling heb maak ik gebruik van literatuuronderzoek om het probleem
-doorgrondiger te onderzoeken en mijn concept te bekomen.
-Hoe onderzocht je dit? Wees volledig.    
-Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (link door naar het protocol).
+
+- Welke moeilijkheden ervaren gebruikers bij het navigeren met een toetsenbord en muis?
+- In welke mate beïnvloedt de ernst van het zichtverlies de toegankelijkheid van digitale toepassingen?
+- Hoe kan een survey toegankelijk worden opgesteld voor mensen met een visuele beperking?
+- In welke mate maken mensen met een visuele beperking gebruik van braille?
+- Hoe kan de interactie tussen de computer en de gebruiker efficiënter verlopen?
+- Welke methoden gebruiken blinde en slechtziende mensen om te typen?
+
+## Methoden
+
+Het onderzoek werd uitgevoerd aan de hand van een combinatie van literatuuronderzoek, een online survey en kwalitatieve interviews.
+
+In eerste instantie werd literatuuronderzoek uitgevoerd via Google Scholar en Consensus. Hierbij werden wetenschappelijke publicaties geraadpleegd rond toegankelijk computergebruik, ondersteunende technologieën en de ervaringen van mensen met een visuele beperking. Aanvullend werden vragen gesteld op Reddit om ervaringen uit de praktijk te verzamelen. Deze aanpak leverde echter onvoldoende bruikbare inzichten op.
+
+Na een overleg met Wanda Gaertner, specialist in inclusief en participatief ontwerpen, werd gekozen voor een survey als volgende onderzoeksstap. Deze werd opgesteld om de probleemruimte verder te verkennen en potentiële deelnemers voor vervolginterviews te identificeren. Bij het ontwikkelen van de survey werd bijzondere aandacht besteed aan digitale toegankelijkheid, met de Web Content Accessibility Guidelines (WCAG) als leidraad.
+
+Vervolgens werden kwalitatieve interviews ingezet om de ervaringen en onderliggende problemen van de doelgroep diepgaander te onderzoeken. Tot slot werd aanvullend literatuuronderzoek uitgevoerd om de geïdentificeerde problemen verder te onderbouwen en mogelijke oplossingsrichtingen te verkennen.
+
+De volledige onderzoeksaanpak en uitvoering zijn terug te vinden in het [onderzoeksprotocol](protocol.pdf).
+
 ## Resultaten
 
-<!--Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).-->
-[Rapport](<Rapport_Discovery.pdf>)    
+De combinatie van literatuuronderzoek, survey en interviews leverde verschillende inzichten op rond de toegankelijkheid van digitale toepassingen. De volledige onderzoeksresultaten zijn opgenomen in het [onderzoeksrapport](Rapport_Discovery.pdf).
 
 ### Literatuuronderzoek
-#### Gestelde vragen(consensus)
-• Problemen van slechtzienden bij het gebruiken van een bureau.
-• Problemen van visueel beperkte mensen bij computergebruik.
-#### Interessante informatie uit papers
-##### Paper 1    
-Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level,
-Satisfaction, and Challenges
-<p align="center">
-  <img src="Effectiveness_of_assistive_technology.png" width="100%">
-</p>
-(McDonnall, Steverson, Sergi, 2023, p.12)    
-“Accessing certain software, websites, or digital documents was the most common challenge experienced,
-mentioned by 59.1% participants, representing an ongoing problem in the technological workplace environment
-for people with B/LV.”
-(McDonnall, M., Steverson, A., & Sergi, K. (2023). Assistive technology use in the workplace by people with
-blindness and low vision: Perceived skill level, satisfaction, and challenges. Assistive Technology, 36, 429 - 436.)
 
-##### Paper 2    
-The accessibility of digital technologies for people with visual impairment and blindness: a scoping review 
+Het literatuuronderzoek werd voornamelijk gestuurd door de volgende zoekvragen:
 
-“For example, many applications or websites are developed for sighted users, where information is
-communicated through visual content without providing alternatives for assistive technology users.”    
-(Kerdar, S. H., & Kirchhoff, B. M. (2024). The accessibility of digital technologies for people with visual impairment
-and blindness: a scoping review. Discover Computing, 27.)
+- Welke problemen ervaren slechtziende en blinde mensen bij computergebruik?
+- Welke toegankelijkheidsproblemen komen voor in digitale werkomgevingen?
+- Welke ondersteunende technologieën worden momenteel gebruikt?
 
-##### Paper 3    
-Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For Visually Impaired Users
+#### Relevante wetenschappelijke bevindingen
 
-"Smartphones, laptops, and tablets are quietly load bearing infrastructure for modern life – the way people study,
-work, communicate and navigate the world. Looking more closely however at how these devices work reveals a
-problem that mainstream technology conversations often ignore; that nearly all of these are designed, from the
-ground up, on the assumption that anyone using them can see."
+**Paper 1 – Assistive Technology Use in the Workplace by People with Blindness and Low Vision: Perceived Skill Level, Satisfaction, and Challenges**
 
-(Nagar, M., N, S., & Jaiswal, A. (2026). Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device For
-Visually Impaired Users. Frontiers of Multidisciplinary Research. Https://doi.org/10.65601/fomr.2026.1.3.4)
-### Info uit Surveys
+Uit onderzoek van McDonnall, Steverson en Sergi (2023) blijkt dat de toegankelijkheid van software, websites en digitale documenten een belangrijke uitdaging blijft. Bij 59,1% van de deelnemers werd dit als een veelvoorkomend probleem vermeld.
 
-<p align="left">
-  <img src="tabel_survey_resultaten.png" width="50%">
-</p>
+\<p align="center">   \<img src="Effectiveness_of_assistive_technology.png" width="100%"> \</p>
 
-### Interview
+*(McDonnall, Steverson & Sergi, 2023, p. 12)*
 
-#### Bevindingen
-Een eerste aandachtspunt is de toegankelijkheid van websites en applicaties. Uit het gesprek blijkt dat sommige
-toepassingen niet voldoende rekening houden met gebruikers die afhankelijk zijn van een schermlezer. Hierdoor
-kunnen bepaalde onderdelen, zoals knoppen, moeilijk te vinden of te bedienen zijn. Dit kan het uitvoeren van
-eenvoudige taken bemoeilijken.
-Ook de navigatie op websites kwam aan bod. Er werd besproken dat de ervaring verschilt tussen websites en dat
-vertrouwdheid met een website een rol speelt. Wanneer een website verandert, kunnen eerder gebruikte
-navigatiemethoden minder bruikbaar worden. Dit toont aan dat een gebruiker niet alleen afhankelijk is van de
-toegankelijkheid van de informatie, maar ook van een consistente en begrijpelijke navigatiestructuur.
+**Paper 2 – The Accessibility of Digital Technologies for People with Visual Impairment and Blindness: A Scoping Review**
+
+Kerdar en Kirchhoff (2024) beschrijven dat veel digitale toepassingen oorspronkelijk ontworpen zijn voor ziende gebruikers. Visuele informatie wordt daarbij niet altijd voorzien van alternatieven die compatibel zijn met ondersteunende technologieën, waardoor de zelfstandige toegang tot digitale informatie wordt bemoeilijkt.
+
+**Paper 3 – Portable Braille Keyboard (Braillex): A Wireless Tactile Input Device for Visually Impaired Users**
+
+Nagar, N. en Jaiswal (2026) benadrukken de afhankelijkheid van digitale technologie in het dagelijkse leven en wijzen op het feit dat veel apparaten en interfaces uitgaan van visuele waarneming. De publicatie bespreekt daarnaast het potentieel van tactiele invoermethoden als alternatief voor traditionele interactievormen.
+
+### Survey
+
+De survey werd gebruikt om ervaringen en moeilijkheden bij computergebruik in kaart te brengen. Daarnaast diende deze om mogelijke deelnemers voor de interviews te identificeren.
+
+\<p align="left">   \<img src="tabel_survey_resultaten.png" width="50%"> \</p>
+
+### Interviews
+
+Uit het interviewonderzoek kwamen verschillende aandachtspunten naar voren.
+
+Een eerste belangrijk thema is de toegankelijkheid van websites en applicaties. Bepaalde digitale elementen, zoals knoppen en interactieve onderdelen, zijn niet altijd correct toegankelijk via schermlezers. Hierdoor kunnen eenvoudige computertaken onnodig complex worden.
+
+Daarnaast blijkt de navigatiestructuur van websites een belangrijke rol te spelen. De gebruikservaring verschilt sterk tussen websites en is gedeeltelijk afhankelijk van de vertrouwdheid van de gebruiker met een bepaalde interface. Wanneer een website wordt aangepast, kunnen eerder aangeleerde navigatiemethoden minder bruikbaar worden. Dit benadrukt het belang van consistente en voorspelbare interfaces.
 
 #### Bespreking van het eerste concept
-Tijdens het interview heb ik mijn eerste concept voorgesteld. Het concept bestaat uit een fysiek aanraakvlak dat
-digitale informatie op een tactiele manier toegankelijk moet maken. Met behulp van bewegende of verhoogde
-elementen zou de gebruiker kunnen voelen waar bepaalde knoppen zich bevinden. Daarnaast zou Voice-over
-informatie geven over het element dat wordt aangeraakt. Een bijkomend idee is om een fysieke schuifregelaar
-te voorzien waarmee de gebruiker door een pagina kan navigeren en beter kan inschatten waar het begin en
-einde van de pagina zich bevinden. Op langere termijn zou eventueel ook AI kunnen worden ingezet om de
-gebruiker te helpen bij het vinden van specifieke informatie of bedieningselementen. De bespreking maakte
-duidelijk dat het belangrijk is om verder na te denken over de samenwerking tussen de gebruiker, de fysieke
-bediening en de software. Een mogelijke uitdaging is hoe het systeem de gebruiker kan begeleiden zonder de
-controle over te nemen. Ook moet verder onderzocht worden hoe de tactiele bediening en de gesproken
-informatie elkaar kunnen aanvullen.
+
+Tijdens het interview werd een eerste oplossingsrichting voorgesteld. Dit concept bestaat uit een fysiek aanraakvlak dat digitale informatie op een tactiele manier toegankelijk maakt. Bewegende of verhoogde elementen zouden de gebruiker in staat stellen om de positie van digitale bedieningselementen fysiek waar te nemen. VoiceOver zou aanvullende gesproken informatie voorzien over het element dat wordt aangeraakt.
+
+Daarnaast werd een fysieke schuifregelaar voorgesteld waarmee de gebruiker door een webpagina kan navigeren en een beter ruimtelijk overzicht van de pagina kan verkrijgen. Op langere termijn werd ook de mogelijke integratie van artificiële intelligentie besproken om specifieke informatie of bedieningselementen sneller terug te vinden.
+
+Uit de bespreking bleek dat vooral de samenwerking tussen fysieke bediening, tactiele feedback en gesproken informatie verder onderzocht moet worden. Hierbij is het belangrijk dat het systeem ondersteuning biedt zonder de zelfstandige controle van de gebruiker te beperken.
 
 ## Conclusies & implicaties
-Door de resultaten uit de verschillende onderzoeksmethoden te combineren, komen drie samenhangende
-aandachtspunten naar voren:
-• Toegankelijkheid van digitale elementen: knoppen, documenten, pop-ups en andere onderdelen zijn
-niet altijd voldoende toegankelijk voor schermlezers.
-• Navigatie en ruimtelijk overzicht: gebruikers kunnen moeite hebben om bedieningselementen te vinden
-en de structuur van een complexe webpagina te begrijpen.
-• Efficiëntie en zelfstandigheid: wanneer informatie moeilijk toegankelijk is of navigatie niet
-vanzelfsprekend verloopt, kunnen extra handelingen en inspanningen nodig zijn.
-De literatuur ondersteunt het bestaan van deze problemen. De twee surveyantwoorden en het interview geven
-daarnaast concrete voorbeelden van moeilijkheden die gebruikers ervaren. Omdat het aantal respondenten
-beperkt is, kunnen de gebruikersresultaten niet als representatief voor de volledige doelgroep worden
-beschouwd. Op basis van deze analyse lijkt het behouden van overzicht tijdens digitale navigatie een
-interessante richting voor verdere conceptontwikkeling. Dit onderwerp verbindt de terugkerende problemen
-rond ontoegankelijke bedieningselementen met de literatuur over lineaire schermlezers en tactiele informatie.
-<!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
-[← Methodologie](methodologie.md) · [Definition →](definition.md)   
+Door de bevindingen uit de verschillende onderzoeksmethoden te combineren, kunnen drie centrale probleemgebieden worden geïdentificeerd:
+
+- **Digitale toegankelijkheid:** interactieve elementen, documenten en andere onderdelen zijn niet altijd voldoende toegankelijk via schermlezers.
+- **Navigatie en ruimtelijk overzicht:** gebruikers kunnen moeilijkheden ervaren bij het lokaliseren van bedieningselementen en het begrijpen van complexe paginaopbouwen.
+- **Efficiëntie en zelfstandigheid:** ontoegankelijke informatie en inconsistente navigatie kunnen leiden tot bijkomende handelingen en een verhoogde inspanning tijdens computergebruik.
+
+De literatuur bevestigt dat deze toegankelijkheidsproblemen ook op grotere schaal voorkomen. De survey en interviews bieden daarnaast praktijkgerichte inzichten in de ervaringen van gebruikers. Door het beperkte aantal surveyantwoorden en interviews kunnen deze resultaten echter niet als representatief voor de volledige doelgroep worden beschouwd.
+
+Op basis van deze bevindingen werd het behouden van overzicht tijdens digitale navigatie geselecteerd als een relevante richting voor verdere conceptontwikkeling. Deze richting vormt een verbinding tussen de problemen rond ontoegankelijke bedieningselementen, de lineaire informatieverwerking van schermlezers en de mogelijkheden van tactiele interactie.
+
+De belangrijkste ontwerpbeslissingen en daaruit voortvloeiende vereisten worden verder uitgewerkt in de [design requirements](design_requirements.md).
+
+[← Methodologie](methodologie.md) · [Definition →](definition.md)
