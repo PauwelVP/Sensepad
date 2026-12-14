@@ -51,7 +51,9 @@ Het literatuuronderzoek werd voornamelijk gestuurd door de volgende zoekvragen:
 
 Uit onderzoek van McDonnall, Steverson en Sergi (2023) blijkt dat de toegankelijkheid van software, websites en digitale documenten een belangrijke uitdaging blijft. Bij 59,1% van de deelnemers werd dit als een veelvoorkomend probleem vermeld.
 
-\<p align="center">   \<img src="Effectiveness_of_assistive_technology.png" width="100%"> \</p>
+<p align="center">
+  <img src="Effectiveness_of_assistive_technology.png" width="100%">
+</p>
 
 *(McDonnall, Steverson & Sergi, 2023, p. 12)*
 
@@ -67,7 +69,9 @@ Nagar, N. en Jaiswal (2026) benadrukken de afhankelijkheid van digitale technolo
 
 De survey werd gebruikt om ervaringen en moeilijkheden bij computergebruik in kaart te brengen. Daarnaast diende deze om mogelijke deelnemers voor de interviews te identificeren.
 
-\<p align="left">   \<img src="tabel_survey_resultaten.png" width="50%"> \</p>
+<p align="left">
+  <img src="tabel_survey_resultaten.png" width="50%">
+</p>
 
 ### Interviews
 
