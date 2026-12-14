@@ -76,13 +76,50 @@ ground up, on the assumption that anyone using them can see."
 Visually Impaired Users. Frontiers of Multidisciplinary Research. Https://doi.org/10.65601/fomr.2026.1.3.4)
 ### Info uit Surveys
 
-<p align="center">
+<p align="left">
   <img src="tabel_survey_resultaten.png" width="50%">
 </p>
 
 ### Interview
 
+#### Bevindingen
+Een eerste aandachtspunt is de toegankelijkheid van websites en applicaties. Uit het gesprek blijkt dat sommige
+toepassingen niet voldoende rekening houden met gebruikers die afhankelijk zijn van een schermlezer. Hierdoor
+kunnen bepaalde onderdelen, zoals knoppen, moeilijk te vinden of te bedienen zijn. Dit kan het uitvoeren van
+eenvoudige taken bemoeilijken.
+Ook de navigatie op websites kwam aan bod. Er werd besproken dat de ervaring verschilt tussen websites en dat
+vertrouwdheid met een website een rol speelt. Wanneer een website verandert, kunnen eerder gebruikte
+navigatiemethoden minder bruikbaar worden. Dit toont aan dat een gebruiker niet alleen afhankelijk is van de
+toegankelijkheid van de informatie, maar ook van een consistente en begrijpelijke navigatiestructuur.
+
+#### Bespreking van het eerste concept
+Tijdens het interview heb ik mijn eerste concept voorgesteld. Het concept bestaat uit een fysiek aanraakvlak dat
+digitale informatie op een tactiele manier toegankelijk moet maken. Met behulp van bewegende of verhoogde
+elementen zou de gebruiker kunnen voelen waar bepaalde knoppen zich bevinden. Daarnaast zou Voice-over
+informatie geven over het element dat wordt aangeraakt. Een bijkomend idee is om een fysieke schuifregelaar
+te voorzien waarmee de gebruiker door een pagina kan navigeren en beter kan inschatten waar het begin en
+einde van de pagina zich bevinden. Op langere termijn zou eventueel ook AI kunnen worden ingezet om de
+gebruiker te helpen bij het vinden van specifieke informatie of bedieningselementen. De bespreking maakte
+duidelijk dat het belangrijk is om verder na te denken over de samenwerking tussen de gebruiker, de fysieke
+bediening en de software. Een mogelijke uitdaging is hoe het systeem de gebruiker kan begeleiden zonder de
+controle over te nemen. Ook moet verder onderzocht worden hoe de tactiele bediening en de gesproken
+informatie elkaar kunnen aanvullen.
+
 ## Conclusies & implicaties
+Door de resultaten uit de verschillende onderzoeksmethoden te combineren, komen drie samenhangende
+aandachtspunten naar voren:
+• Toegankelijkheid van digitale elementen: knoppen, documenten, pop-ups en andere onderdelen zijn
+niet altijd voldoende toegankelijk voor schermlezers.
+• Navigatie en ruimtelijk overzicht: gebruikers kunnen moeite hebben om bedieningselementen te vinden
+en de structuur van een complexe webpagina te begrijpen.
+• Efficiëntie en zelfstandigheid: wanneer informatie moeilijk toegankelijk is of navigatie niet
+vanzelfsprekend verloopt, kunnen extra handelingen en inspanningen nodig zijn.
+De literatuur ondersteunt het bestaan van deze problemen. De twee surveyantwoorden en het interview geven
+daarnaast concrete voorbeelden van moeilijkheden die gebruikers ervaren. Omdat het aantal respondenten
+beperkt is, kunnen de gebruikersresultaten niet als representatief voor de volledige doelgroep worden
+beschouwd. Op basis van deze analyse lijkt het behouden van overzicht tijdens digitale navigatie een
+interessante richting voor verdere conceptontwikkeling. Dit onderwerp verbindt de terugkerende problemen
+rond ontoegankelijke bedieningselementen met de literatuur over lineaire schermlezers en tactiele informatie.
 <!--Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).-->
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)   
