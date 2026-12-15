@@ -32,9 +32,10 @@ Na een overleg met Wanda Gaertner, specialist in inclusief en participatief ontw
 Vervolgens werden kwalitatieve interviews ingezet om de ervaringen en onderliggende problemen van de doelgroep diepgaander te onderzoeken. Tot slot werd aanvullend literatuuronderzoek uitgevoerd om de geïdentificeerde problemen verder te onderbouwen en mogelijke oplossingsrichtingen te verkennen.
 
 De volledige onderzoeksaanpak en uitvoering zijn terug te vinden in de protocollen:
-[Literatuur protocol](reports%and%protocols\Literatuuronderzoek%protocol%discovery.pdf).    
 
-[Interview protocol](reports%and%protocols\interview%protocol%Discovery.pdf).
+[Literatuur protocol](Literatuuronderzoek_protocol_discovery.pdf).    
+
+[Interview protocol](interview_protocol_Discovery.pdf).
 
 ## Resultaten
 
