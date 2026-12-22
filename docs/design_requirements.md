@@ -1,6 +1,6 @@
 [← Terug naar hoofdpagina](../README.md)
 
-# Overzicht van Design Requirements
+<!--# Overzicht van Design Requirements
 > ❌ niet voldaan || ⚠️ gedeeltelijk voldaan || ✅ voldaan ||
 
 **⭐ Key Succes Criteria**
@@ -18,6 +18,6 @@
 **Veiligheid**
 |ID|Design Requirement|Source|Status|
 |:---|:---|:---|:---:|
-|3.1|De pods ... |[2.1 User test](url)|✅|
+|3.1|De pods ... |[2.1 User test](url)|✅|-->
 
 [← Conclusie](conclusie.md) · [Bill of Materials →](bom.md)   
