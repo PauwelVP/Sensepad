@@ -3,6 +3,10 @@
 
 Voor de ontwikkeling van Sensepad werd gekozen voor een user-centred en iteratieve ontwerpaanpak. Hierbij staan de behoeften en ervaringen van blinde en slechtziende computergebruikers centraal. Doorheen het proces werden kwalitatief onderzoek, prototyping en gebruikerstesten gecombineerd om ontwerpkeuzes en aannames te onderbouwen en bij te sturen.
 
+<p align="center">
+  <img src="Methodologie_affinity.png" width="100%">
+</p>
+
 ## Discovery - Probleemverkenning
 
 In de eerste fase werd het probleem verkend aan de hand van interview met gebruiker (N=1), een literatuurstudie en benchmarking van bestaande oplossingen. Het doel was om inzicht te krijgen in de huidige manier waarop blinde gebruikers computers bedienen, welke moeilijkheden ze ervaren en waar mogelijkheden liggen voor verbetering. Op basis hiervan werden eerste ideeën en concepten ontwikkeld.
