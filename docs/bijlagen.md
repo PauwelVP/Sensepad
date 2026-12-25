@@ -5,21 +5,21 @@
 ## Discovery
 
 * Literatuuronderzoek (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+  * [Protocol](<../reports and protocols/Literatuuronderzoek_protocol_discovery.pdf>)
+  * [Rapport](<../reports and protocols/XXX.pdf>)
     
-* Interviews (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* Interviews (N=1)
+  * [Protocol](<../reports and protocols/interview_protocol_Discovery.pdf>)
+  * [Rapport](<../reports and protocols/Rapport_Discovery.pdf>)
     
 ## Definition
 
-* User testing wave 1 (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* User testing wave 1 (N=4)
+  * [Protocol](<../reports and protocols/XXX.pdf>)
+  * [Rapport](<../reports and protocols/XXX.pdf>)
     
-* User testing wave 2 (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* User testing wave 2 (N=4)
+  * [Protocol](<../reports and protocols/Testprotocol Wave 2.pdf>)
+  * [Rapport](<../reports and protocols/Research Report Wave 2.pdf>)
 
   [← Noot inzake het gebruik van AI](ai.md) · [Licentie →](licentie.md) 

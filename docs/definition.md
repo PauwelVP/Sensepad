@@ -28,7 +28,7 @@ We voerden kwalitatieve, individueel begeleide gebruikerstesten uit bij vier res
 | **2. Trilprototype** | Een beweegbare cilindervormige knop met manueel aangestuurde trilmotor. | Nagaan of trillingen als primaire feedback of als aanvullend grenssignaal bruikbaar zijn. |
 | **3. Auditief prototype** | Een Figma-model van een mailinterface dat elementen op basis van cursorlocatie voorleest. | Verstaanbare schermlezer en controle over het moment van voorlezen. |
 
-![Testopstelling met tactiel prototype](sensepad_wave1_testopstelling.jpg)
+![Testopstelling met tactiel prototype](../img/Foto%20van%20de%20testopstelling%20(.jpg).jpg)
 
 *Figuur 1. Foto van de tactiele testopstelling*
 
@@ -38,7 +38,7 @@ De respondenten verkenden de prototypes en voerden opdrachten uit, waaronder kno
 
 De antwoorden werden per testonderdeel gegroepeerd en aan de hypotheses gekoppeld. Als een bevinding bij meer dan de helft van de vier respondenten voorkwam, werd die als patroon beschouwd. De resultaten zijn indicatief, niet statistisch representatief.
 
-**Volledige methode:** [Testprotocol Wave 1]().
+**Volledige methode:** [Testprotocol Wave 1](<../reports and protocols/XXX.pdf>)
 
 ## Resultaten
 
@@ -64,7 +64,7 @@ Een respondent beschreef een volledige voelbare 3D-kaart als een **“ideale opl
 | **H4: Lichtere feedback volstaat** | Genuanceerd: de gewenste sterkte verschilt per gebruiker. |
 | **H5: Zelfstandig nauwkeurig lokaliseren** | Gedeeltelijk ondersteund; extra centreerhulp blijft wenselijk. |
 
-**Volledige resultaten, observaties en verdere bespreking**: [Research Report Wave 1]().
+**Volledige resultaten, observaties en verdere bespreking**: [Research Report Wave 1](<../reports and protocols/XXX.pdf>)
 
 ## Conclusies & implicaties
 

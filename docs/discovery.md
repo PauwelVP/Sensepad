@@ -33,13 +33,13 @@ Vervolgens werden kwalitatieve interviews ingezet om de ervaringen en onderligge
 
 De volledige onderzoeksaanpak en uitvoering zijn terug te vinden in de protocollen:
 
-[Literatuur protocol](Literatuuronderzoek_protocol_discovery.pdf).    
+[Literatuur protocol](<../reports and protocols/Literatuuronderzoek_protocol_discovery.pdf>).    
 
-[Interview protocol](interview_protocol_Discovery.pdf).
+[Interview protocol](<../reports and protocols/interview_protocol_Discovery.pdf>).
 
 ## Resultaten
 
-De combinatie van literatuuronderzoek, survey en interviews leverde verschillende inzichten op rond de toegankelijkheid van digitale toepassingen. De volledige onderzoeksresultaten zijn opgenomen in het [onderzoeksrapport](/reports%20and%20protocols/Rapport_Discovery.pdf).
+De combinatie van literatuuronderzoek, survey en interviews leverde verschillende inzichten op rond de toegankelijkheid van digitale toepassingen. De volledige onderzoeksresultaten zijn opgenomen in het [onderzoeksrapport](<../reports and protocols/Rapport_Discovery.pdf>).
 
 ### Literatuuronderzoek
 
@@ -55,9 +55,7 @@ Het literatuuronderzoek werd voornamelijk gestuurd door de volgende zoekvragen:
 
 Uit onderzoek van McDonnall, Steverson en Sergi (2023) blijkt dat de toegankelijkheid van software, websites en digitale documenten een belangrijke uitdaging blijft. Bij 59,1% van de deelnemers werd dit als een veelvoorkomend probleem vermeld.
 
-<p align="center">
-  <img src="Effectiveness_of_assistive_technology.png" width="100%">
-</p>
+![Tabel 1](../img/Effectiveness_of_assistive_technology.png)
 
 *(McDonnall, Steverson & Sergi, 2023, p. 12)*
 
@@ -73,9 +71,7 @@ Nagar, N. en Jaiswal (2026) benadrukken de afhankelijkheid van digitale technolo
 
 De survey werd gebruikt om ervaringen en moeilijkheden bij computergebruik in kaart te brengen. Daarnaast diende deze om mogelijke deelnemers voor de interviews te identificeren.
 
-<p align="left">
-  <img src="tabel_survey_resultaten.png" width="50%">
-</p>
+![Tabel 2](../img/tabel_survey_resultaten.png)
 
 ### Interviews
 
