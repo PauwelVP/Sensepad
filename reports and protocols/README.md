@@ -7,3 +7,9 @@
 ## [Literatuuronderzoek Protocol](<Literatuuronderzoek protocol discovery.pdf>)
 ## [Interview Protocol](<interview protocol Discovery.pdf>)
 ## [Rapport](<Rapport_Discovery.pdf>)
+
+# Defenition
+## [Test Protocol wave 1](<>)
+## [Test Protocol wave 2](<>)
+## [Rapport wave 1](<>)
+## [Rapport wave 2](<>)
