@@ -4,7 +4,7 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=x)
+* Literatuuronderzoek (N=3)
   * [Protocol](<../reports and protocols/Literatuuronderzoek_protocol_discovery.pdf>)
   * [Rapport](<../reports and protocols/XXX.pdf>)
     

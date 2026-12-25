@@ -7,7 +7,7 @@ Voor de ontwikkeling van Sensepad werd gekozen voor een user-centred en iteratie
 
 ## Discovery - Probleemverkenning
 
-In de eerste fase werd het probleem verkend aan de hand van interview met gebruiker (N=1), een literatuurstudie en benchmarking van bestaande oplossingen. Het doel was om inzicht te krijgen in de huidige manier waarop blinde gebruikers computers bedienen, welke moeilijkheden ze ervaren en waar mogelijkheden liggen voor verbetering. Op basis hiervan werden eerste ideeën en concepten ontwikkeld.
+In de eerste fase werd het probleem verkend aan de hand van interview met gebruiker (N=1), een literatuurstudie (N = 3), survey (N = 2) en benchmarking van bestaande oplossingen. Het doel was om inzicht te krijgen in de huidige manier waarop blinde gebruikers computers bedienen, welke moeilijkheden ze ervaren en waar mogelijkheden liggen voor verbetering. Op basis hiervan werden eerste ideeën en concepten ontwikkeld.
 
 ## Definition - Onderzoek en validatie
 
