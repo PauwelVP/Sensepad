@@ -12,5 +12,4 @@ Daarnaast ligt de grootste uitdaging niet noodzakelijk bij het navigeren van gek
 
 De verdere ontwikkeling vraagt daarom niet alleen om een verfijning van het huidige concept, maar ook om een kritische reflectie van de oorspronkelijke ontwerpuitgangspunten. De belangrijkste uitdaging blijft om een oplossing te ontwikkelen die daadwerkelijk inspeelt op de noden en problemen van de doelgroep.
 
-
 [← Bill of Materials](bom.md) · [Noot inzake het gebruik van AI →](ai.md)   
