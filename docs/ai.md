@@ -5,5 +5,6 @@ Integreer een kritische reflectie in deze toelichting.-->
 # Noot inzake het gebruik van AI
 Storyboard - Figma AI gebruikt op basis van per situatie gegeven uitleg, voor totaal 9 situaties om een storyboard te maken..
 Protocols - Claude Anthropic AI gebruikt om leesbaarheid en samenhang van testprotocol wave 1 & 2 te verbeteren, zonder inhoudelijke veranderingen.
+Reserach report - Claude Antropic AI gebruikt om leesbaarheid en samenhang van onderzoeksraport wave 2 te verbeteren, zonder inhoudelijke veranderingen.
 Links - ChatGPT om hulp gevraagd bij het correct opstellen van links en verwijzingen naar afbeeldingen en pdf bestanden uit andere mappen.
 [← Kritische Reflectie](reflectie.md) · [Bijlagen →](bijlagen.md) 
