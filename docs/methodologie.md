@@ -25,5 +25,4 @@ Na elke testfase werden de resultaten geanalyseerd en gebruikt om ontwerpkeuzes 
 
 De inzichten uit beide waves vormen de basis voor de verdere design requirements en de ontwikkeling van het concept in het tweede semester.
 
-[AFBEELDING NOG IN TE VOEGEN!!]
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
