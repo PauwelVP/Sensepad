@@ -38,7 +38,7 @@ De respondenten verkenden de prototypes en voerden opdrachten uit, waaronder kno
 
 De antwoorden werden per testonderdeel gegroepeerd en aan de hypotheses gekoppeld. Als een bevinding bij meer dan de helft van de vier respondenten voorkwam, werd die als patroon beschouwd. De resultaten zijn indicatief, niet statistisch representatief.
 
-**Volledige methode:** [Testprotocol Wave 1](<../reports and protocols/XXX.pdf>)
+**Volledige methode:** [Testprotocol Wave 1](<../reports and protocols/Testprotocol_Wave_1.pdf>)
 
 ## Resultaten
 
@@ -64,7 +64,7 @@ Een respondent beschreef een volledige voelbare 3D-kaart als een **“ideale opl
 | **H4: Lichtere feedback volstaat** | Genuanceerd: de gewenste sterkte verschilt per gebruiker. |
 | **H5: Zelfstandig nauwkeurig lokaliseren** | Gedeeltelijk ondersteund; extra centreerhulp blijft wenselijk. |
 
-**Volledige resultaten, observaties en verdere bespreking**: [Research Report Wave 1](<../reports and protocols/XXX.pdf>)
+**Volledige resultaten, observaties en verdere bespreking**: [Research Report Wave 1](<../reports and protocols/Onderzoeksrapport_Wave_1.pdf>)
 
 ## Conclusies & implicaties
 
