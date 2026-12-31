@@ -11,13 +11,9 @@
 
 Maak gebruik van bronverwijzingen ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] . -->  
 Blinde mensen ervaren moeilijkheden bij het navigeren door digitale interfaces, zoals websites en applicaties. Momenteel zijn ze hiervoor voornamelijk afhankelijk van schermlezers en de tab-toets. Deze hulpmiddelen laten gebruikers van het ene interactieve element naar het andere springen, waardoor navigeren vaak trager en minder efficiënt verloopt dan met een traditionele computermuis. Bovendien ontbreekt een ruimtelijk overzicht van de interface, waardoor gebruikers moeilijk kunnen inschatten waar bepaalde elementen zich bevinden, bijvoorbeeld als er een tekst staat die zegt:"rechts onderaan inloggen". Niet alle applicaties ondersteunen bovendien schermlezers of navigatie via de tab-toets omdat deze afhankelijk zijn van de tekst die webdevelopers ingeven voor die knop.
-### Paper 2
-The accessibility of digital technologies for people with visual impairment and blindness: a scoping review
-“For example, many applications or websites are developed for sighted users, where information is
-communicated through visual content without providing alternatives for assistive technology users.”
-(Kerdar, S. H., & Kirchhoff, B. M. (2024). The accessibility of digital technologies for people with visual impairment
-and blindness: a scoping review.
-Discover Computing, 27.)
+
+**“For example, many applications or websites are developed for sighted users, where information is communicated through visual content without providing alternatives for assistive technology users.”**
+*(Kerdar, S. H., & Kirchhoff, B. M. (2024). The accessibility of digital technologies for people with visual impairment and blindness: a scoping review. Discover Computing, 27.)*
 
 Om dit probleem aan te pakken, werd Sensepad ontwikkeld. Het project werd onderzocht aan de hand van interviews tijdens zowel de Discovery(N=1)- als de Definition(N=4)-fase. Vervolgens werden twee prototypewaves uitgevoerd, waarbij telkens dezelfde vier deelnemers betrokken werden (N=4). De eerste wave richtte zich op de tactiliteit en de algemene feedback die het product genereert. Tijdens de tweede wave lag de focus op de interactie met het product, waaronder de fysieke vertaling van muisfuncties.
 
