@@ -19,7 +19,7 @@
 |ID|Design Requirement|bron|Status|
 |:---|:---|:---|:---:|
 |3.1|De pods ... |[2.1 User test](url)|✅|-->
-# Overzicht van Design Requirements
+# Design Requirements
 
 ## Legenda:
 ✅ Voldaan tijdens gebruikerstesten  
@@ -43,7 +43,7 @@
 | 2.2 | Het product ondersteunt de gebruiker bij het centreren op interactieve elementen. | Wave 1, DV3 | ⚠️ |
 | 2.3 | De linker- en rechtermuisknop zijn geïntegreerd in de voelknop. | Wave 2, testonderdeel 1 | ⚠️ |
 | 2.4 | Het product beschikt over een fysieke scrolbediening. | Wave 2, DV1 | ⚠️ |
-| 2.5 | De scrolbediening ondersteunt zowel gewoon als infinite scrolling. | Wave 2, testonderdeel 4 | ❌ |
+| 2.5 | De scrolbediening ondersteunt zowel gewoon als infinit scrolling. | Wave 2, testonderdeel 4 | ❌ |
 | 2.6 | De scrolbediening biedt een duidelijke tactiele positie-indicatie. | Wave 2, testonderdeel 2 | ❌ |
 | 2.7 | Het product beschikt over een fysieke aanduiding van de schermgrenzen. | Wave 1, DV1 | ✅ |
 
@@ -66,4 +66,15 @@
 | 4.3 | De gebruiker kan auditieve feedback op aanvraag ontvangen. | Wave 1, testonderdeel 3 | ❌ |
 | 4.4 | Eventuele trillingen zijn zacht en worden uitsluitend als aanvullende feedback gebruikt. | Wave 1, testonderdeel 6 | ⚠️ |
 | 4.5 | Het product is bruikbaar zonder restzicht. | Wave 1, conclusie | ⚠️ |
+## Concept op basis van design requirements
+<p align="center">
+  <img src="img/IMG_0395.jpeg" width="100%">
+</p>
+
+### 1
+Dit scrolmechanisme ondersteund zowel eindig scrollen als oneindig scrollen, wanneer de schuifknop onderaan komt kan je deze over tilten om verder te scrollen.
+### 2
+De knop komt uit wanneer je over een indrukbaar element komt met de cursor, linker muisknop is gewoon indrukken, rechter muisknop is lang indrukken.
+### 3
+Om het mechanisme dicht te maken is er een soort rolband die enkel een kleine gleuf heeft om de cursor nog op en neer te laten gaan.
 [← Conclusie](conclusie.md) · [Bill of Materials →](bom.md)   
