@@ -67,7 +67,7 @@
 | 4.4 | Eventuele trillingen zijn zacht en worden uitsluitend als aanvullende feedback gebruikt. | Wave 1, testonderdeel 6 | ⚠️ |
 | 4.5 | Het product is bruikbaar zonder restzicht. | Wave 1, conclusie | ⚠️ |
 ## Concept op basis van design requirements
-[concept](../img/IMG_0395.jpeg)
+![concept](../img/IMG_0395.jpeg)
 
 ### 1
 Dit scrolmechanisme ondersteund zowel eindig scrollen als oneindig scrollen, wanneer de schuifknop onderaan komt kan je deze over tilten om verder te scrollen.
