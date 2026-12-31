@@ -4,7 +4,7 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=10)
+* Literatuuronderzoek (N=11)
   * [Protocol](<../reports and protocols/Literatuuronderzoek_protocol_discovery.pdf>)
   * [Rapport](<../reports and protocols/Rapport_Discovery.pdf>)
     
